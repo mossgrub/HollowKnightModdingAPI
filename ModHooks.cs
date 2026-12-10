@@ -144,6 +144,12 @@ namespace Modding
                         settings.ModEnabledSettings.Add(x.Name, x.Enabled);
                 }
                 
+                string settingsDir = Path.GetDirectoryName(SettingsPath);
+                if (!string.IsNullOrEmpty(settingsDir))
+                {
+                    Directory.CreateDirectory(settingsDir);
+                }
+
                 if (File.Exists(SettingsPath + ".bak")) 
                     File.Delete(SettingsPath + ".bak");
                 
