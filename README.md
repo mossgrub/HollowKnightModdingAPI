@@ -1,2 +1,2 @@
 # Hollow Knight Modding API
-Hollow Knight Mobile Modding API based on the desktop version.
+Mobile Modding API based on the desktop version.
